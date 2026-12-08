@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://fashion.example/ontology#a_pattern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://fashion.example/ontology#Article"/>
+    <rdfs:range rdf:resource="https://fashion.example/ontology#Motif"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#a_group">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://fashion.example/ontology#Article"/>
+    <rdfs:range rdf:resource="https://fashion.example/ontology#GroupeVetement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#moyen">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://fashion.example/ontology#Preference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#a_type">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://fashion.example/ontology#Article"/>
+    <rdfs:range rdf:resource="https://fashion.example/ontology#TypeProduit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#eleve">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://fashion.example/ontology#Preference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#a_colour">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://fashion.example/ontology#Article"/>
+    <rdfs:range rdf:resource="https://fashion.example/ontology#Couleur"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#Rayon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#GroupeVetement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#TypeProduit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#a_department">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://fashion.example/ontology#Article"/>
+    <rdfs:range rdf:resource="https://fashion.example/ontology#Rayon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#Client">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#prefere">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://fashion.example/ontology#Client"/>
+    <rdfs:range rdf:resource="https://fashion.example/ontology#Preference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#achat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://fashion.example/ontology#Client"/>
+    <rdfs:range rdf:resource="https://fashion.example/ontology#Article"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#faible">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://fashion.example/ontology#Preference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#Preference">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#Couleur">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#critere">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://fashion.example/ontology#Preference"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#Motif">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://fashion.example/ontology#Article">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

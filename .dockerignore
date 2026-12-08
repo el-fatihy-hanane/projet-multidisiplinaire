@@ -1,0 +1,12 @@
+.git
+.env
+.venv
+**/node_modules
+**/__pycache__
+runs
+data
+release
+release_*
+**/dist
+*.zip
+*.sqlite*

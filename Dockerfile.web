@@ -1,0 +1,17 @@
+FROM node:24-alpine AS build
+WORKDIR /web
+COPY web/package*.json ./
+RUN npm ci
+COPY web/ .
+RUN npm run build
+
+FROM node:24-alpine
+ENV NODE_ENV=production WEB_DIST=/app/dist
+WORKDIR /app
+COPY api/package*.json ./
+RUN npm ci --omit=dev
+COPY api/index.js api/store.js ./
+COPY --from=build /web/dist ./dist
+EXPOSE 3000
+USER node
+CMD ["node","index.js"]

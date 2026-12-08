@@ -1,0 +1,7 @@
+PREFIX mode: <https://fashion.example/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?client ?produit ?nom ?couleur WHERE {
+  ?client mode:achat ?produit .
+  ?produit rdfs:label ?nom ; mode:a_colour ?couleur .
+}
+LIMIT 20

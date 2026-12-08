@@ -1,0 +1,11 @@
+PREFIX mode: <https://fashion.example/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?client ?libelle ?moyen ?eleve WHERE {
+  ?client mode:prefere ?preference .
+  ?preference mode:critere/rdfs:label ?libelle ;
+              mode:moyen ?moyen ;
+              mode:eleve ?eleve .
+  FILTER(?eleve > 0)
+}
+ORDER BY DESC(?eleve)
+LIMIT 30

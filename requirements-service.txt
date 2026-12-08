@@ -1,0 +1,7 @@
+tensorflow-cpu==2.19.1
+pandas>=2.2,<3
+numpy>=1.26,<2.2
+scikit-learn>=1.5,<2
+rdflib>=7,<8
+fastapi>=0.115,<1
+uvicorn>=0.34,<1

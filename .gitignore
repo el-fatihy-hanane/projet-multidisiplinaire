@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+node_modules/
+web/dist/
+data/
+runs/
+release/
+*.sqlite*
+*.zip
+*.log
+release_*/
+mlruns/
